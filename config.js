@@ -58,7 +58,7 @@ window.BDAY_CONFIG = {
 
   /* ---------- 6. Music ----------------------------------------------------- */
   music: {
-    src: "assets/audio/hbd.mp3",   // "" = no music at all
+    src: "assets/audio/hbd.mp3.mp3",   // "" = no music at all
     volume: 0.9,                   // 0 (silent) to 1 (full)
     // At the big moment the room sings "happy birthday dear ..." and her name
     // lights up exactly on the name. These three numbers fit hbd.mp3 only.
@@ -75,71 +75,35 @@ window.BDAY_CONFIG = {
   // No empty lines at all? Then the lines are grouped into cards of about 3.
   // Every word is shown exactly as you type it.
   message: `
-Today is...
-as beautiful as other days
+selamat ulang tahun yaa
+babaskuu ❤️
 
-but you realize
-another year has gone
-in a blink of the eyes
+hari ini...
+satu tahun lagi berhasil kamu lewatii
+dan aku bangga banget sama kamuu
 
-however
-Do you know..?
-today is just special
-so special to you
+terima kasih yaa
+sudah bertahan sejauh inii
+meski banyak hal yang nggak mudah
+kamu tetap kuat dan jalan teruss
 
-that's why
-Let's make it...
-the best celebration ever
+kamu hebat bangeet
+dan kamu sangaat berhargaa
+jangan pernah ragu sama diri sendiri yaa
 
-and let me share...
-a piece of happiness to you
-I made all this...
-as a birthday present to you
+semoga semua hal baik
+dan apa yang kamu harapkan selama inii
+bisa tercapai satu per satu
+suatu saat nantii
 
-I'm glad we met on zzz
-thanks for the friendship we made
-thanks for everything
-
-I wish you all the best
-May your life be at ease
-May all your wishes come true
-
-Remember
-your ambitions
-you live as a free bird...
-flying in the blue sky
-
-Now things are different...
-real story of your life
-is just about to begin
-indeed..
-
-but...
-don't worry
-
-because...
-God has your back
-
-and
-this year will be better
-and I hope
-you'll find...
-happiness along the way
-
-keep your spirit up
-enjoy every single moment...
-that you experience today
-
-fill it with your most beautiful smile
-and make it the best memory..
-
-lastly...
-I'd like to wish you one more time
-a very happy birthday babyy ❤️
+sehat selaluu
+bahagia teruss
+sekali lagi selamat ulang tahun
+babaskuu 🥳✨
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
-  googleAnalyticsId: "G-8SQ2H9J48M",   // "" = no tracking script is loaded at all
+  googleAnalyticsId: "",   // "" = no tracking script is loaded at all
 
   /* ---------- 9. Every word on the screen ---------------------------------- */
   // Reword or translate anything below. Words in {curly braces} are filled in
